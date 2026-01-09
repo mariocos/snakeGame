@@ -1,0 +1,17 @@
+/****************************************/
+/*      (\__/)                          */
+/*      (o^.^)                          */
+/*     z(_(")_(")_                      */
+/*                                      */
+/*   Mariocos: Snake Game               */
+/****************************************/
+
+This is a very simple snake game to be played in the terminal.
+
+I did not implement game hooks so you have to press enter after each input 'wasd'.
+It should be compatible with windows, however i did not test this.
+
+just cc snake.c and start the program with ./a.out.
+
+It was implemented in about an hour after a bet made during a coffee break with my friend.
+When he finishes his implementation i will add a link to his repo so you can compare.
